@@ -10,6 +10,8 @@
 [![Target](https://img.shields.io/badge/target-ExamClient%20v7.9.9-informational)](#)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+📄 **[Detailed project introduction (Chinese) → docs/PROJECT_INTRODUCTION.zh-CN.md](docs/PROJECT_INTRODUCTION.zh-CN.md)**
+
 ---
 
 ## Short description (GitHub "About")
@@ -58,6 +60,8 @@ ExamClient v7.9.9 is a PyInstaller-packaged, PyQt6/QtWebEngine-based desktop wra
 None of this is necessary to display an exam page. The goal of this project is to keep the wrapper working (page loading, bridge APIs, downloads, single-instance/IPC, etc.) while removing the kiosk/network/process side effects **inside the client itself**, with no changes to Windows settings, routes, proxies, registry, or antivirus configuration.
 
 ## Project introduction
+
+> Full write-up (Chinese, with root-cause table, design trade-offs and verification): **[docs/PROJECT_INTRODUCTION.zh-CN.md](docs/PROJECT_INTRODUCTION.zh-CN.md)**. The summary below is the English version.
 
 ### Cause — what the client actually does
 

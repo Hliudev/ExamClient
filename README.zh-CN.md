@@ -7,6 +7,8 @@
 > **ExamClient v7.9.9 去限制补丁**：针对 ExamClient 桌面客户端的极简、可逆兼容性补丁。  
 > 去掉强制全屏、永久置顶/抢焦点、路由断网、系统代理劫持与进程查杀，保留考试/作业页面全部功能，并且**不改动操作系统与任何其他软件**。
 
+📄 **[详细项目介绍（原因 / 过程 / 方法 / 验证）→ docs/PROJECT_INTRODUCTION.zh-CN.md](docs/PROJECT_INTRODUCTION.zh-CN.md)**
+
 ---
 
 ## 一句话简介（GitHub About）
@@ -55,6 +57,8 @@ ExamClient v7.9.9 是一个用 PyInstaller 打包（Python 3.12 + PyQt6/QtWebEng
 这些机制对于“把网页显示出来”并不是必需的，却会影响多任务、无障碍使用以及用户自己的安全软件。本项目在**客户端内部**移除这些行为：页面照常加载、桥接接口照常工作，但不再锁屏、不再动路由/代理/IPv6、不再杀进程。
 
 ## 项目介绍
+
+> 更完整的版本（含根因对照表、方案取舍、实现与验证细节）见 **[docs/PROJECT_INTRODUCTION.zh-CN.md](docs/PROJECT_INTRODUCTION.zh-CN.md)**；下面为摘要。
 
 ### 原因：问题出在哪
 
