@@ -5,6 +5,8 @@
 > **ExamClient v7.9.9 patch** — a minimal, reversible compatibility patch for the ExamClient desktop launcher.
 > It removes forced fullscreen, always-on-top focus hijacking, network blackholing, system-proxy hijacking and process killing — while keeping the exam/homework portal fully functional and leaving the operating system untouched.
 
+**Software identification**: the Chinese name of this client is **希冀考试客户端** (*Xiji Exam Client*). Many unrelated apps share the generic name "ExamClient" — this project targets specifically the **v7.9.9** desktop client whose window title is `Exam Client` and whose startup dialog is titled `希冀考试客户端` (see [Screenshots](#screenshots) below). Its original `ExamClient.exe` is 2,272,624 bytes / SHA-256 `e9b59098122db65372863b2b724a6cc95ca3e83934ab5f988d7a4d5931663437`.
+
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-lightgrey)](#)
 [![Python](https://img.shields.io/badge/bytecode-Python%203.12-blue)](#)
 [![Target](https://img.shields.io/badge/target-ExamClient%20v7.9.9-informational)](#)
@@ -17,6 +19,24 @@
 ## Short description (GitHub "About")
 
 > Patched ExamClient v7.9.9 launcher: removes forced fullscreen, always-on-top focus lock, network blackholing, system-proxy hijack and process killing while keeping the exam portal fully functional. Download, replace the original exe, done.
+
+---
+
+## Screenshots
+
+**1. Main window after launch** — the client wraps the exam/assignment portal (希冀 computer courses platform):
+
+![ExamClient main window](docs/images/examclient-main.jpg)
+
+**2. Startup dialog** — on first launch it asks for a token or exam address and shows `客户端版本：v7.9.9`:
+
+<img src="docs/images/examclient-launch-dialog.png" width="300" alt="ExamClient startup dialog: token / exam address input, v7.9.9">
+
+**3. Application icon** — the "CG" logo shown in the title bar and taskbar:
+
+<img src="docs/images/examclient-icon.png" width="118" alt="ExamClient application icon">
+
+> Screenshots are taken from the original, unpatched v7.9.9 client and are included only to identify the target software. All rights in the application, its logo and page content belong to their respective owners.
 
 ---
 
@@ -127,6 +147,10 @@ ExamClient/
 ├── README.md                      # this file (English)
 ├── README.zh-CN.md                # 简体中文 README
 ├── docs/
+│   ├── images/
+│   │   ├── examclient-main.jpg          # screenshot: main window
+│   │   ├── examclient-launch-dialog.png # screenshot: startup token dialog
+│   │   └── examclient-icon.png          # application icon ("CG")
 │   ├── PROJECT_INTRODUCTION.md    # full project introduction (English)
 │   └── PROJECT_INTRODUCTION.zh-CN.md   # 项目介绍：原因 / 过程 / 方法（中文详细版）
 ├── src/

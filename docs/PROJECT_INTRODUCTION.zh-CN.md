@@ -10,7 +10,7 @@
 **副标题**：ExamClient v7.9.9 去限制补丁（ExamClient Patch）
 **一句话简介**：已打补丁的 ExamClient v7.9.9 客户端：移除强制全屏、永久置顶、抢焦点、路由断网、系统代理劫持与进程查杀，保留考试页面全部功能。下载、替换原 exe，即可使用。
 
-**目标软件**：ExamClient v7.9.9 —— 使用 PyInstaller（onedir 模式）打包、运行在 Python 3.12 + PyQt6 / QtWebEngine 之上的在线考试门户桌面外壳。
+**目标软件**：ExamClient v7.9.9（中文名：**希冀考试客户端**）—— 使用 PyInstaller（onedir 模式）打包、运行在 Python 3.12 + PyQt6 / QtWebEngine 之上的在线考试门户桌面外壳。窗口标题为 `Exam Client`，启动对话框标题为 `希冀考试客户端`。
 
 **交付形态**：只替换客户端安装目录下的 `ExamClient.exe`。仓库根目录直接提供预编译的补丁版 `ExamClient.exe`（基于 v7.9.9 原版生成），下载后覆盖原文件即可使用，不需要其他文件或操作；仓库同时提供补丁源码、构建脚本与文档，供审计或针对其他构建自行重新生成。仓库不包含原版客户端文件，使用者需自行拥有原版客户端。
 

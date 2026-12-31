@@ -10,7 +10,7 @@
 **Subtitle**: ExamClient v7.9.9 de-restriction patch (ExamClient Patch)
 **One-line summary**: Patched ExamClient v7.9.9 client: removes forced fullscreen, always-on-top, focus stealing, route-blackhole network cut, system-proxy hijacking and process killing, while keeping the exam portal fully functional. Download, replace the original exe, done.
 
-**Target software**: ExamClient v7.9.9 — a desktop wrapper for an online exam portal, packaged with PyInstaller (onedir mode) and running on Python 3.12 + PyQt6 / QtWebEngine.
+**Target software**: ExamClient v7.9.9 (Chinese name: **希冀考试客户端**, *Xiji Exam Client*) — a desktop wrapper for an online exam portal, packaged with PyInstaller (onedir mode) and running on Python 3.12 + PyQt6 / QtWebEngine. The window title is `Exam Client` and the startup dialog is titled `希冀考试客户端` (see screenshots in the READMEs).
 
 **Distribution**: only `ExamClient.exe` inside the client's installation directory is replaced. The repository root ships a prebuilt patched `ExamClient.exe` (generated from the v7.9.9 original): download it and overwrite the original file — no other files or steps are required. The repository also includes the patch source, build scripts and documentation for auditing or for rebuilding against other builds. The original vendor executable is not included; users must own the original client.
 

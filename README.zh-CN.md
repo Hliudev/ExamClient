@@ -7,6 +7,8 @@
 > **ExamClient v7.9.9 去限制补丁**：针对 ExamClient 桌面客户端的极简、可逆兼容性补丁。  
 > 去掉强制全屏、永久置顶/抢焦点、路由断网、系统代理劫持与进程查杀，保留考试/作业页面全部功能，并且**不改动操作系统与任何其他软件**。
 
+**软件识别**：本客户端的中文名是 **希冀考试客户端**。网上叫 “ExamClient” 的软件很多，本项目仅针对 **v7.9.9** 版本、窗口标题为 `Exam Client`、启动对话框标题为 `希冀考试客户端` 的这款客户端（见下方[软件截图](#软件截图)）。其原版 `ExamClient.exe` 大小为 2,272,624 字节，SHA-256 为 `e9b59098122db65372863b2b724a6cc95ca3e83934ab5f988d7a4d5931663437`。
+
 📄 **[详细项目介绍（原因 / 过程 / 方法 / 验证）→ docs/PROJECT_INTRODUCTION.zh-CN.md](docs/PROJECT_INTRODUCTION.zh-CN.md)** · [English](docs/PROJECT_INTRODUCTION.md)
 
 ---
@@ -14,6 +16,24 @@
 ## 一句话简介（GitHub About）
 
 > 已打补丁的 ExamClient v7.9.9 客户端：移除强制全屏、永久置顶、抢焦点、路由断网、系统代理劫持与进程查杀，保留考试页面全部功能。下载、替换原 exe，即可使用。
+
+---
+
+## 软件截图
+
+**1. 打开后的主界面** —— 客户端加载的考试/作业门户（希冀计算机课程平台）：
+
+![ExamClient 主界面](docs/images/examclient-main.jpg)
+
+**2. 刚打开时的启动对话框** —— 要求输入令牌或考试地址，并显示 `客户端版本：v7.9.9`：
+
+<img src="docs/images/examclient-launch-dialog.png" width="300" alt="希冀考试客户端启动对话框：输入令牌或考试地址，v7.9.9">
+
+**3. 软件图标** —— 标题栏 / 任务栏上的 “CG” 图标：
+
+<img src="docs/images/examclient-icon.png" width="118" alt="希冀考试客户端 软件图标">
+
+> 截图取自原版（未打补丁的）v7.9.9 客户端，仅用于帮助识别目标软件；软件、图标及页面内容的全部权利归其原权利人所有。
 
 ---
 
@@ -124,6 +144,10 @@ ExamClient/
 ├── README.md                      # 英文 README
 ├── README.zh-CN.md                # 本文件
 ├── docs/
+│   ├── images/
+│   │   ├── examclient-main.jpg          # 截图：打开后的主界面
+│   │   ├── examclient-launch-dialog.png # 截图：启动输入令牌对话框
+│   │   └── examclient-icon.png          # 软件图标（CG）
 │   ├── PROJECT_INTRODUCTION.md    # 项目介绍英文版（English）
 │   └── PROJECT_INTRODUCTION.zh-CN.md   # 项目介绍详细版（原因 / 过程 / 方法 / 验证）
 ├── src/
@@ -131,7 +155,7 @@ ExamClient/
 ├── tools/
 │   ├── extract_archive.py         # 只读的 CArchive / PYZ 查看工具
 │   └── build_patch.py             # 从原版 exe 重新构建补丁版
-└── LICENSE                        # MIT（仅代码与文档；不含任何厂商二进制）
+└── LICENSE                        # MIT（仅代码与文档；预编译 exe 除外）
 ```
 
 仓库根目录包含**预编译的补丁版** `ExamClient.exe`（见[下载即用](#下载即用不需要其他文件或额外操作)）。本仓库不包含**原版**客户端文件，使用补丁需要你自己已拥有原版客户端。
