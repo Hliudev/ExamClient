@@ -1,4 +1,4 @@
-# ExamClient
+# ExamClient 希冀考试客户端
 
 **English** | [简体中文](README.zh-CN.md)
 
