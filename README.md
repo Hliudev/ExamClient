@@ -10,7 +10,7 @@
 [![Target](https://img.shields.io/badge/target-ExamClient%20v7.9.9-informational)](#)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-📄 **[Detailed project introduction (Chinese) → docs/PROJECT_INTRODUCTION.zh-CN.md](docs/PROJECT_INTRODUCTION.zh-CN.md)**
+📄 **[Detailed project introduction → docs/PROJECT_INTRODUCTION.md](docs/PROJECT_INTRODUCTION.md)** · [简体中文](docs/PROJECT_INTRODUCTION.zh-CN.md)
 
 ---
 
@@ -61,7 +61,7 @@ None of this is necessary to display an exam page. The goal of this project is t
 
 ## Project introduction
 
-> Full write-up (Chinese, with root-cause table, design trade-offs and verification): **[docs/PROJECT_INTRODUCTION.zh-CN.md](docs/PROJECT_INTRODUCTION.zh-CN.md)**. The summary below is the English version.
+> Full write-up (root-cause table, design trade-offs and verification): **[docs/PROJECT_INTRODUCTION.md](docs/PROJECT_INTRODUCTION.md)** (English) · **[docs/PROJECT_INTRODUCTION.zh-CN.md](docs/PROJECT_INTRODUCTION.zh-CN.md)** (中文). The summary below is the English version.
 
 ### Cause — what the client actually does
 
@@ -127,6 +127,7 @@ ExamClient/
 ├── README.md                      # this file (English)
 ├── README.zh-CN.md                # 简体中文 README
 ├── docs/
+│   ├── PROJECT_INTRODUCTION.md    # full project introduction (English)
 │   └── PROJECT_INTRODUCTION.zh-CN.md   # 项目介绍：原因 / 过程 / 方法（中文详细版）
 ├── src/
 │   └── examclient_patch_main.py   # wrapper script that gets compiled into the patched `main` entry

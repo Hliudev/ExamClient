@@ -7,7 +7,7 @@
 > **ExamClient v7.9.9 去限制补丁**：针对 ExamClient 桌面客户端的极简、可逆兼容性补丁。  
 > 去掉强制全屏、永久置顶/抢焦点、路由断网、系统代理劫持与进程查杀，保留考试/作业页面全部功能，并且**不改动操作系统与任何其他软件**。
 
-📄 **[详细项目介绍（原因 / 过程 / 方法 / 验证）→ docs/PROJECT_INTRODUCTION.zh-CN.md](docs/PROJECT_INTRODUCTION.zh-CN.md)**
+📄 **[详细项目介绍（原因 / 过程 / 方法 / 验证）→ docs/PROJECT_INTRODUCTION.zh-CN.md](docs/PROJECT_INTRODUCTION.zh-CN.md)** · [English](docs/PROJECT_INTRODUCTION.md)
 
 ---
 
@@ -58,7 +58,7 @@ ExamClient v7.9.9 是一个用 PyInstaller 打包（Python 3.12 + PyQt6/QtWebEng
 
 ## 项目介绍
 
-> 更完整的版本（含根因对照表、方案取舍、实现与验证细节）见 **[docs/PROJECT_INTRODUCTION.zh-CN.md](docs/PROJECT_INTRODUCTION.zh-CN.md)**；下面为摘要。
+> 更完整的版本（含根因对照表、方案取舍、实现与验证细节）见 **[docs/PROJECT_INTRODUCTION.zh-CN.md](docs/PROJECT_INTRODUCTION.zh-CN.md)**（中文）· **[docs/PROJECT_INTRODUCTION.md](docs/PROJECT_INTRODUCTION.md)**（English）；下面为摘要。
 
 ### 原因：问题出在哪
 
@@ -124,6 +124,7 @@ ExamClient/
 ├── README.md                      # 英文 README
 ├── README.zh-CN.md                # 本文件
 ├── docs/
+│   ├── PROJECT_INTRODUCTION.md    # 项目介绍英文版（English）
 │   └── PROJECT_INTRODUCTION.zh-CN.md   # 项目介绍详细版（原因 / 过程 / 方法 / 验证）
 ├── src/
 │   └── examclient_patch_main.py   # 会被编译进补丁版 main 入口的包装脚本
