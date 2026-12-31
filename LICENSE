@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Hliu
+Copyright (c) 2026 ExamClient patch contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Note on the prebuilt executable:
+The file `ExamClient.exe` at the repository root is a modified copy of the
+third-party ExamClient v7.9.9 launcher. It is NOT licensed under the MIT
+License above; it is included solely as a convenience patch for users who
+already legally own the original application. All rights in the original
+software remain with its respective rights holder. If you are a rights holder
+and want this file removed, please open an issue and it will be taken down.
